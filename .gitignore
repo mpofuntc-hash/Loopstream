@@ -1,0 +1,6 @@
+# Added during workspace setup
+node_modules/
+.next/
+.env
+.env.*.local
+.env.local
