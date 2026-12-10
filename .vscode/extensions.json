@@ -1,7 +1,6 @@
 {
   "recommendations": [
     "anthropic.claude-code",
-    "GitHub.copilot",
     "GitHub.copilot-chat",
     "mikestead.dotenv",
     "EditorConfig.EditorConfig",
